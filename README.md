@@ -12,6 +12,22 @@ Your job search, played like a quest: track every application, build a bank of r
   <sub>Windows 10 and 11 · 88 MB · <a href="https://github.com/CorithLabs/OfferQuest-releases/releases/latest">Release notes</a></sub>
 </p>
 
+
+<p align="center">
+  <img src="screenshots/applications.png" alt="The applications board, from wishlist to offer" width="100%">
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/prep.png" alt="A prep chat with Claude, with Save cards for a story and a round log entry"><br><sub><b>Prep with Claude.</b> Turns what you say into stories and round notes, saved only when you click Save.</sub></td>
+    <td width="50%"><img src="screenshots/story-bank.png" alt="The story bank, with themes and gaps"><br><sub><b>Story bank.</b> Your best examples, tagged by the themes interviewers ask about.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/insights.png" alt="Insights: stats, a weekly goal chart and where applications went"><br><sub><b>Insights.</b> Where applications stall and what gets you interviews.</sub></td>
+    <td width="50%"><img src="screenshots/assistant-dark.png" alt="The assistant open beside Today, in dark mode"><br><sub><b>Assistant (Ctrl+K), in dark mode.</b> Knows your whole search; every change waits for your OK.</sub></td>
+  </tr>
+</table>
+
 ---
 
 ## What you need
