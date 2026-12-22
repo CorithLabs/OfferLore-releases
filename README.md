@@ -1,15 +1,16 @@
 <p align="center">
-  <img src="logo.svg" alt="OfferQuest" width="96" height="96">
+  <img src="logo.svg" alt="OfferLore" width="96" height="96">
 </p>
 
-<h1 align="center">OfferQuest</h1>
+<h1 align="center">OfferLore</h1>
 
 <p align="center"><b>Track it. Tell it. Land it.</b><br>
-Your job search, played like a quest: track every application, build a bank of real interview stories, and prep each round with Claude.</p>
+Your job search, told as a story worth hearing: track every application, build a bank of real interview stories, and prep each round with Claude.</p>
 
 <p align="center">
-  <a href="https://github.com/CorithLabs/OfferQuest-releases/releases/latest/download/OfferQuest.exe"><b>⬇ Download OfferQuest for Windows</b></a><br>
-  <sub>Windows 10 and 11 · 88 MB · <a href="https://github.com/CorithLabs/OfferQuest-releases/releases/latest">Release notes</a></sub>
+  <a href="https://github.com/CorithLabs/OfferLore-releases/releases/latest/download/OfferLore.exe"><b>⬇ Download OfferLore for Windows</b></a><br>
+  <sub>Windows 10 and 11 · 88 MB · <a href="https://github.com/CorithLabs/OfferLore-releases/releases/latest">Release notes</a></sub><br>
+  <sub>Formerly called OfferQuest. Same app, new name; your data carries over.</sub>
 </p>
 
 
@@ -33,16 +34,18 @@ Your job search, played like a quest: track every application, build a bank of r
 ## What you need
 
 - A Windows 10 or 11 computer.
-- A **Claude Pro or Max** subscription. OfferQuest uses your own Claude account through Claude Code; there's no API key and no extra bill.
+- A **Claude Pro or Max** subscription. OfferLore uses your own Claude account through Claude Code; there's no API key and no extra bill.
 
 ## Install
 
-1. [Download OfferQuest.exe](https://github.com/CorithLabs/OfferQuest-releases/releases/latest/download/OfferQuest.exe) and double-click it.
+1. [Download OfferLore.exe](https://github.com/CorithLabs/OfferLore-releases/releases/latest/download/OfferLore.exe) and double-click it.
 2. Windows will say **"Windows protected your PC"**, because the app isn't code-signed yet. Click **More info**, then **Run anyway**.
-3. OfferQuest opens in its own window. If Claude Code isn't installed, it installs it for you.
+3. OfferLore opens in its own window. If Claude Code isn't installed, it installs it for you.
 4. Sign in to Claude when it asks. You only do this once.
 
 Close the window to quit. Double-click the exe to start it again. To update, replace the exe with a newer one; your data stays.
+
+**Coming from OfferQuest?** Close it, download OfferLore and open it. It finds your existing data by itself, and you can then delete `OfferQuest.exe`.
 
 ## What it does
 
@@ -60,12 +63,12 @@ Close the window to quit. Double-click the exe to start it again. To update, rep
 
 ## Your data stays on your computer
 
-Everything you add is stored in `%LOCALAPPDATA%\OfferQuest\data` on your computer. There's no OfferQuest account or server. Claude sees only what you send it while using the Claude features, under your own Claude account. You can download or delete all your data from Settings.
+Everything you add is stored in `%LOCALAPPDATA%\OfferLore\data` on your computer (or `%LOCALAPPDATA%\OfferQuest\data` if you started with OfferQuest). There's no OfferLore account or server. Claude sees only what you send it while using the Claude features, under your own Claude account. You can download or delete all your data from Settings.
 
 ## Check your download
 
-Each [release](https://github.com/CorithLabs/OfferQuest-releases/releases) lists the file's SHA-256 checksum. In PowerShell, run `Get-FileHash .\OfferQuest.exe` in the download folder and compare.
+Each [release](https://github.com/CorithLabs/OfferLore-releases/releases) lists the file's SHA-256 checksum. In PowerShell, run `Get-FileHash .\OfferLore.exe` in the download folder and compare.
 
 ---
 
-<p align="center"><sub>© 2026 CorithLabs. All rights reserved. OfferQuest is not affiliated with or endorsed by Anthropic. Claude is a trademark of Anthropic.</sub></p>
+<p align="center"><sub>© 2026 CorithLabs. All rights reserved. OfferLore is not affiliated with or endorsed by Anthropic. Claude is a trademark of Anthropic.</sub></p>
